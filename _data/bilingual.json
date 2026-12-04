@@ -32,6 +32,10 @@
   },
   "papers": [
     {
+      "en": "Secure Client-side Watermarking Revisited: A Randomized Functional Encryption Perspective",
+      "zh": ""
+    },
+    {
       "en": "STEAD: Subversion-Resistant Portable Encrypted Data Deduplication with File Sharing",
       "zh": "STEAD：支持文件共享的抗颠覆攻击便携式加密数据去重"
     },
