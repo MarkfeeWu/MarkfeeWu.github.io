@@ -52,7 +52,7 @@ permalink: /publications/
     <li data-tags="CCF Rank-A,Journal paper">
       <strong><u>Pengfei Wu</u></strong>, Lisha Yao, Jianting Ning, Ee-Chien Chang, Jia Xu, Yang Yang, Zhonghai Wu, and Robert H. Deng.
       Secure Client-side Watermarking Revisited: A Randomized Functional Encryption Perspective.
-      In <em>Transactions on Dependable and Secure Computing</em>, 2027.
+      In <em>IEEE Transactions on Dependable and Secure Computing (TDSC)</em>, 2027.
       <div class="paper-tags" role="group" aria-label="paper-label"></div>
     </li>
     </ol>
