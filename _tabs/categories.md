@@ -46,9 +46,21 @@ permalink: /publications/
   <p class="paper-empty" hidden>No paper under this topic。</p>
 
   <!-- Keep each year heading outside its ordered list: optional </li> removal is then safe. -->
+  <div class="paper-year-group" data-year="2027">
+    <h3>2027</h3>
+    <ol class="paper-list" start="1">
+    <li data-tags="CCF Rank-A,Journal paper">
+      <strong><u>Pengfei Wu</u></strong>, Lisha Yao, Jianting Ning, Ee-Chien Chang, Jia Xu, Yang Yang, Zhonghai Wu, and Robert H. Deng.
+      Secure Client-side Watermarking Revisited: A Randomized Functional Encryption Perspective.
+      In <em>Transactions on Dependable and Secure Computing</em>, 2027.
+      <div class="paper-tags" role="group" aria-label="paper-label"></div>
+    </li>
+    </ol>
+  </div>
+  
   <div class="paper-year-group" data-year="2026">
     <h3>2026</h3>
-    <ol class="paper-list" start="1">
+    <ol class="paper-list" start="2">
     <li data-tags="CCF Rank-A,Journal paper">
       Changsong Jiang, Xiaosong Zhang, Guomin Yang, Zhongming Wang, Meng Hao,
       <strong><u>Pengfei Wu</u></strong>.
@@ -98,7 +110,7 @@ permalink: /publications/
 
   <div class="paper-year-group" data-year="2025">
     <h3>2025</h3>
-    <ol class="paper-list" start="8">
+    <ol class="paper-list" start="9">
     <li data-tags="CCF Rank-A,Journal paper">
       Lisha Yao, Jian Weng, <strong><u>Pengfei Wu</u></strong>, Shixin Chen, Jianfei Sun, Guomin Yang, and Robert H. Deng.
       Breaking the Trilemma: Toward Efficient, Privacy-Preserving, and Forward-Secure Data Sharing in the Post-Quantum Era.
@@ -170,7 +182,7 @@ permalink: /publications/
 
   <div class="paper-year-group" data-year="2024">
     <h3>2024</h3>
-    <ol class="paper-list" start="19">
+    <ol class="paper-list" start="20">
     <li data-tags="CCF Rank-C,Journal paper">
       Fucai Zhou, Qiyu Wu, <strong><u>Pengfei Wu</u></strong>, Jian Xu, and Da Feng.
       Privacy-preserving and verifiable data aggregation for Internet of Vehicles.
@@ -188,7 +200,7 @@ permalink: /publications/
 
   <div class="paper-year-group" data-year="2023">
     <h3>2023</h3>
-    <ol class="paper-list" start="21">
+    <ol class="paper-list" start="22">
     <li data-tags="CCF Rank-B,Journal paper">
       Minjun Deng, Kai Zhang, <strong><u>Pengfei Wu</u></strong>, Mi Wen, and Jianting Ning
       DCDPI: Dynamic and Continuous Deep Packet Inspection in Secure Outsourced Middleboxes.
@@ -224,7 +236,7 @@ permalink: /publications/
 
   <div class="paper-year-group" data-year="2022">
     <h3>2022</h3>
-    <ol class="paper-list" start="26">
+    <ol class="paper-list" start="27">
     <li data-tags="CCF Rank-A,Journal paper">
       <strong><u>Pengfei Wu</u></strong>, Qi Li, Jianting Ning, Xinyi Huang, and Wei Wu. 
       Differentially Oblivious Data Analysis with Intel SGX: Design, Optimization, and Evaluation.
@@ -260,7 +272,7 @@ permalink: /publications/
 
   <div class="paper-year-group" data-year="2021">
     <h3>2021</h3>
-    <ol class="paper-list" start="31">
+    <ol class="paper-list" start="32">
     <li data-tags="CCF Rank-A,Journal paper">
       Jianfei Sun, Hu Xiong, Xuyun Nie, Yinghui Zhang, and <strong><u>Pengfei Wu</u></strong>.
       On the Security of Privacy-Preserving Attribute-Based Keyword Search in Shared Multi-owner Setting.
@@ -290,7 +302,7 @@ permalink: /publications/
 
   <div class="paper-year-group" data-year="2020">
     <h3>2020</h3>
-    <ol class="paper-list" start="35">
+    <ol class="paper-list" start="36">
     <li data-tags="CCF Rank-B,Journal paper">
       Yangguang Tian, Yingjiu Li, Robert H. Deng, Nan Li, <strong><u>Pengfei Wu</u></strong>, and Anyi Liu.
       A New Framework for Privacy-Preserving Biometric-Based Remote User Authentication.
@@ -314,7 +326,7 @@ permalink: /publications/
 
   <div class="paper-year-group" data-year="2019">
     <h3>2019</h3>
-    <ol class="paper-list" start="38">
+    <ol class="paper-list" start="39">
     <li data-tags="CCF Rank-C,Conference paper">
       <strong><u>Pengfei Wu</u></strong>, Qingni Shen, Robert H. Deng, Ximeng Liu, Yinghui Zhang, and Zhonghai Wu. 
       ObliDC: An SGX-based oblivious distributed computing framework with formal proof. 
@@ -332,7 +344,7 @@ permalink: /publications/
 
   <div class="paper-year-group" data-year="2018">
     <h3>2018</h3>
-    <ol class="paper-list" start="40">
+    <ol class="paper-list" start="41">
     <li data-tags="CCF Rank-A (Chinese),Journal paper">
       <strong><u>Pengfei Wu</u></strong>, Qingni Shen, Jia Qin, Wenjun Qian, Cong Li, and Zhonghai Wu.
       不经意随机访问机研究综述.
