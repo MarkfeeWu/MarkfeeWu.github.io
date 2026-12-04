@@ -62,8 +62,7 @@ permalink: /publications/
     <h3>2026</h3>
     <ol class="paper-list" start="2">
     <li data-tags="CCF Rank-A,Journal paper">
-      Changsong Jiang, Xiaosong Zhang, Guomin Yang, Zhongming Wang, Meng Hao,
-      <strong><u>Pengfei Wu</u></strong>.
+      Changsong Jiang, Xiaosong Zhang, Guomin Yang, Zhongming Wang, Meng Hao, and <strong><u>Pengfei Wu</u></strong>.
       STEAD: Subversion-Resistant Portable Encrypted Data Deduplication with File Sharing.
       In <em>IEEE Transactions on Information Forensics and Security (TIFS)</em>, 2026.
       <!-- Tags are generated here automatically. -->
